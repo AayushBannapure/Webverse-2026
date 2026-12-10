@@ -1,6 +1,7 @@
 # RakshaQ — Unified Emergency Intelligence & Response Platform
 
 **One platform. Every emergency. Smarter response.**
+
 *This project was built in 2 Hours in an AI-assisted intra-collegiate event.*
 
 RakshaQ is a multi-hazard emergency reporting and response coordination platform designed to connect citizens, emergency responders, and command-centre operators through a unified digital system.
