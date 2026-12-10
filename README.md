@@ -48,6 +48,10 @@ RakshaQ includes a risk-awareness module designed to help citizens understand po
 
 ### 3. Responder Dashboard
 
+
+<img width="2872" height="1508" alt="image" src="https://github.com/user-attachments/assets/6c197ea5-c683-4f93-a0b3-4d2f3b2b1950" />
+
+
 A centralized interface for managing incoming emergency reports.
 
 - View submitted incidents.
