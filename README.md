@@ -173,13 +173,13 @@ Make sure you have the following installed:
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/AayushBannapure/Webverse-2026.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd <PROJECT_DIRECTORY>
+cd Webverse-2026
 ```
 
 ### 3. Install dependencies
